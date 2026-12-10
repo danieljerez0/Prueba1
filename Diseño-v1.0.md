@@ -1,5 +1,5 @@
 # Diseño – Juego del ahorcado
-Main
+## Main
 Crea una `Partida`.
 Mientras no `esCompleta()` y `quedanIntentos()`:
 `representarAhorcado(nErrores)`
